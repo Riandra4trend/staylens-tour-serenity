@@ -1,0 +1,255 @@
+{
+  "id": "719b68fe-2758-4a32-af9c-fb2cd7bd5610",
+  "slug": "serenity",
+  "title": "Serenity Villa",
+  "subtitle": "A modern villa set among pine trees, lawn and cool mountain air",
+  "description": "Serenity Villa is a beautiful villa built to provide warmth, comfort and tranquility for every guest who stays.\n\nThe choice of a location that is far from the crowds and a natural atmosphere surrounded by pine trees can spoil the eyes for a moment, and supported by fresh air and cool weather will leave a unique impression for every guest who stays.\n\nPlease book now as it is guaranteed that you will enjoy and come back to this homey villa. Thank you.\n\nThe space\nBedrooms\n\n• Bedroom 1 : 1 King Bed\n• Bedroom 2: 2 Queen Bed\n• Bedroom 3: 2 Double Bed\n• Bedroom 4 : 1 Single Bed\n• Extrabed : 4 Matrass\n• Bedding set\n\nBathroom\n\n• 3 Bathrooms\n• Water Heater\n• Walk in Shower\n• Amenities\n• Tissue\n• Towels\n• Hairdryer\n• Iron\n\nLiving Room\n\n• Living Room\n• LED TV\n• Sofa\n• Tissue Box\n• Karaoke Set\n\nKitchen & Dinning\n\n• Dining Table\n• Kitchen Set\n• Microwave\n• Refrigerator\n• Rice Cooker\n• Kitchenware\n• BBQ Grill\n• Dispenser with Mineral Water\n• Gas\n\nServices\n\n• Free Parking\n• Free Wi-Fi\n• Butler 24 Hours\n• Garden\n• Gathering Space\n• Children Playing Field\n• Billiard\n• Jacuzzi\n• Baby Chair\n• Basketball Hoop\n• Soccer ( untuk anak )\n• Badminton Net\n. Table Tennis\n• Free 1 Gallon Mineral Water ( 19L ) /",
+  "locale": "en",
+  "preview": false,
+  "scenes": [
+    {
+      "id": "villa-front-and-lawn",
+      "title": "Villa front and lawn",
+      "kind": "flat",
+      "source": "scenes/villa-front-and-lawn.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "glass-balcony-facade",
+          "yaw": 24.0,
+          "pitch": -8.0,
+          "label": "Glass balcony facade"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "glass-balcony-facade",
+      "title": "Glass balcony facade",
+      "kind": "flat",
+      "source": "scenes/glass-balcony-facade.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "staircase-and-open-living-area",
+          "yaw": 24.0,
+          "pitch": -8.0,
+          "label": "Staircase and open living area"
+        },
+        {
+          "to": "villa-front-and-lawn",
+          "yaw": -24.0,
+          "pitch": -8.0,
+          "label": "Villa front and lawn"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "staircase-and-open-living-area",
+      "title": "Staircase and open living area",
+      "kind": "flat",
+      "source": "scenes/staircase-and-open-living-area.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "dining-room",
+          "yaw": 24.0,
+          "pitch": -8.0,
+          "label": "Dining room"
+        },
+        {
+          "to": "glass-balcony-facade",
+          "yaw": -24.0,
+          "pitch": -8.0,
+          "label": "Glass balcony facade"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "dining-room",
+      "title": "Dining room",
+      "kind": "flat",
+      "source": "scenes/dining-room.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "billiard-area",
+          "yaw": 24.0,
+          "pitch": -8.0,
+          "label": "Billiard area"
+        },
+        {
+          "to": "staircase-and-open-living-area",
+          "yaw": -24.0,
+          "pitch": -8.0,
+          "label": "Staircase and open living area"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "billiard-area",
+      "title": "Billiard area",
+      "kind": "flat",
+      "source": "scenes/billiard-area.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "main-bedroom",
+          "yaw": 24.0,
+          "pitch": -8.0,
+          "label": "Main bedroom"
+        },
+        {
+          "to": "dining-room",
+          "yaw": -24.0,
+          "pitch": -8.0,
+          "label": "Dining room"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "main-bedroom",
+      "title": "Main bedroom",
+      "kind": "flat",
+      "source": "scenes/main-bedroom.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "twin-bed-bedroom",
+          "yaw": 24.0,
+          "pitch": -8.0,
+          "label": "Twin bed bedroom"
+        },
+        {
+          "to": "billiard-area",
+          "yaw": -24.0,
+          "pitch": -8.0,
+          "label": "Billiard area"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "twin-bed-bedroom",
+      "title": "Twin bed bedroom",
+      "kind": "flat",
+      "source": "scenes/twin-bed-bedroom.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "bathroom-with-bathtub",
+          "yaw": 24.0,
+          "pitch": -8.0,
+          "label": "Bathroom with bathtub"
+        },
+        {
+          "to": "main-bedroom",
+          "yaw": -24.0,
+          "pitch": -8.0,
+          "label": "Main bedroom"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "bathroom-with-bathtub",
+      "title": "Bathroom with bathtub",
+      "kind": "flat",
+      "source": "scenes/bathroom-with-bathtub.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "window-seat-by-the-glass",
+          "yaw": 24.0,
+          "pitch": -8.0,
+          "label": "Window seat by the glass"
+        },
+        {
+          "to": "twin-bed-bedroom",
+          "yaw": -24.0,
+          "pitch": -8.0,
+          "label": "Twin bed bedroom"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "window-seat-by-the-glass",
+      "title": "Window seat by the glass",
+      "kind": "flat",
+      "source": "scenes/window-seat-by-the-glass.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "deck-over-the-greenery",
+          "yaw": 24.0,
+          "pitch": -8.0,
+          "label": "Deck over the greenery"
+        },
+        {
+          "to": "bathroom-with-bathtub",
+          "yaw": -24.0,
+          "pitch": -8.0,
+          "label": "Bathroom with bathtub"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "deck-over-the-greenery",
+      "title": "Deck over the greenery",
+      "kind": "flat",
+      "source": "scenes/deck-over-the-greenery.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "window-seat-by-the-glass",
+          "yaw": -24.0,
+          "pitch": -8.0,
+          "label": "Window seat by the glass"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 0.0,
+      "initial_pitch": 0.0
+    }
+  ],
+  "start_scene": null,
+  "branding": {
+    "primary_color": "#0F766E",
+    "accent_color": "#F59E0B",
+    "background_color": "#0B1220",
+    "logo": null
+  },
+  "contact": {
+    "cta_label": "Book this stay",
+    "booking_url": "https://www.airbnb.com/rooms/48024346",
+    "whatsapp": null,
+    "email": null,
+    "website": null
+  },
+  "autorotate": true,
+  "lead_id": "airbnb:48024346"
+}
