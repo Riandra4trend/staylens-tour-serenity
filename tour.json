@@ -23,7 +23,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     },
     {
       "id": "glass-balcony-facade",
@@ -47,7 +51,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     },
     {
       "id": "staircase-and-open-living-area",
@@ -71,7 +79,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     },
     {
       "id": "dining-room",
@@ -95,7 +107,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     },
     {
       "id": "billiard-area",
@@ -119,7 +135,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     },
     {
       "id": "main-bedroom",
@@ -143,7 +163,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     },
     {
       "id": "twin-bed-bedroom",
@@ -167,7 +191,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     },
     {
       "id": "bathroom-with-bathtub",
@@ -191,7 +219,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     },
     {
       "id": "window-seat-by-the-glass",
@@ -215,7 +247,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     },
     {
       "id": "deck-over-the-greenery",
@@ -233,7 +269,11 @@
       ],
       "hotspots": [],
       "initial_yaw": 0.0,
-      "initial_pitch": 0.0
+      "initial_pitch": 0.0,
+      "generated": false,
+      "plan_position": null,
+      "outdoor": null,
+      "surroundings": null
     }
   ],
   "start_scene": null,
@@ -251,5 +291,8 @@
     "website": null
   },
   "autorotate": true,
-  "lead_id": "airbnb:48024346"
+  "lead_id": "airbnb:48024346",
+  "plan": null,
+  "ai_360": false,
+  "context": null
 }
